@@ -1,53 +1,62 @@
-# Resume Builder
+# Amin Gholamzadeh — CV
 
-This project uses [RenderCV](https://github.com/rendercv/rendercv) to create a
-resume PDF from [`Resume.yaml`](./Resume.yaml).
+> A version-controlled CV, built with [RenderCV](https://github.com/rendercv/rendercv) and automatically published with GitHub Actions.
 
-## Setup
+## View the CV
 
-RenderCV requires Python 3.12 or newer. This project uses
-[uv](https://docs.astral.sh/uv/) to manage Python and project dependencies, so
-you do not need `pip` installed in the system Python.
+| Format | Link |
+| --- | --- |
+| **Web preview** | [View the CV in your browser](https://amtronics.github.io/resumebuilder/cvs/master_cv/Amin_Gholamzadeh_CV.html) |
+| **PDF** | [Open or download the PDF](https://amtronics.github.io/resumebuilder/cvs/master_cv/Amin_Gholamzadeh_CV.pdf) |
+| **All published formats** | [Open the CV home page](https://amtronics.github.io/resumebuilder/) |
 
-1. Install uv using its [official installation instructions](https://docs.astral.sh/uv/getting-started/installation/).
-2. From this directory, install Python 3.12 and sync the project environment:
+The site is public. The PDF is also uploaded as a `resume-pdfs` artifact on
+each successful [workflow run](https://github.com/amtronics/resumebuilder/actions/workflows/render-cv.yml),
+where it can be downloaded directly.
 
-   ```sh
-   uv python install 3.12
-   uv sync
-   ```
+## About this project
 
-## Edit and render
-
-Replace the example details in `Resume.yaml` with your own, then generate the
-PDF and other output formats:
-
-```sh
-uv run rendercv render Resume.yaml
-```
-
-RenderCV writes generated files to `rendercv_output/`. To rebuild automatically
-whenever you save the YAML file, run:
-
-```sh
-uv run rendercv render Resume.yaml --watch
-```
-
-The RenderCV JSON Schema is linked in `Resume.yaml` to enable editor
+The CV content lives in [`master_cv.yaml`](./master_cv.yaml). RenderCV turns
+the YAML source into a professionally typeset PDF and a browser-friendly HTML
+version. The source file includes a link to RenderCV's JSON Schema for editor
 validation and completion.
 
-## GitHub Actions
+When a root-level `.yaml` or `.yml` file is pushed to `main`, the workflow
+automatically:
 
-Pushing a root-level `.yaml` or `.yml` file automatically runs the
-[Render CV and publish preview workflow](./.github/workflows/render-cv.yml).
-The workflow renders every root-level YAML file and publishes an HTML preview
-and PDF to GitHub Pages from the `main` branch. Open the **Resume previews**
-link in the workflow run summary to view or download them in your browser. The
-PDF is also uploaded as the `resume-pdfs` artifact on each workflow run, so it
-remains available from the run's **Artifacts** section until the repository's
-artifact retention period expires. You can start the workflow manually from
-the repository's **Actions** tab.
+1. Validates and renders each resume as HTML and PDF.
+2. Publishes the results to [GitHub Pages](https://amtronics.github.io/resumebuilder/).
+3. Uploads the PDFs as the `resume-pdfs` workflow artifact.
 
-The Pages preview is publicly accessible. Enable GitHub Pages for the
-repository with **Settings → Pages → Build and deployment → Source: GitHub
-Actions** if Pages has not been enabled yet.
+The generated Pages links are also included in the workflow run summary. You
+can trigger a render manually from the repository's
+[Actions tab](https://github.com/amtronics/resumebuilder/actions/workflows/render-cv.yml).
+
+## Edit and render locally
+
+RenderCV requires Python 3.12 or newer. Install [`uv`](https://docs.astral.sh/uv/)
+using its [installation guide](https://docs.astral.sh/uv/getting-started/installation/),
+then set up the project environment:
+
+```sh
+uv python install 3.12
+uv sync
+```
+
+Edit `master_cv.yaml` and render the CV:
+
+```sh
+uv run rendercv render master_cv.yaml
+```
+
+Output files are written to `rendercv_output/`. For live regeneration while
+editing:
+
+```sh
+uv run rendercv render master_cv.yaml --watch
+```
+
+## Repository
+
+[Source code and resume YAML on GitHub](https://github.com/amtronics/resumebuilder)
+· [RenderCV documentation](https://docs.rendercv.com)

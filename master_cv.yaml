@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Amin Gholamzadeh
+  headline: Engineering Professional | Embedded Systems and Software
+  location: Stuttgart (Remote)
+  phone: "+447721742173"
+  email: amin.gholamzadeh@icloud.com
+  social_networks:
+    - network: LinkedIn
+      username: gholamzadehamin
+  sections:
+    Professional Profile:
+      - An engineering professional with 10 years of experience contributing to complex, safety-critical, high-reliability projects across the automotive and railway industries. Experienced in embedded systems and software design, test automation, delivery, and support.
+      - Combines technical execution with cross-disciplinary coordination, workflow improvement, performance monitoring, and helping teams deliver reliable results in demanding environments. Skilled at translating complex technical requirements into structured execution and improving quality through testing and automation.
+      - Brings a practical, detail-oriented, outcome-focused approach, with particular interest in roles where technical depth and leadership intersect through engineering ownership, cross-functional collaboration, and improving how teams design, test, and deliver systems.
+    Core Skills:
+      - label: Embedded software and tooling
+        details: C, C++, Python, JavaScript
+      - label: DevOps and delivery
+        details: CI/CD, Jenkins, GitHub Actions, Robot Framework, Git, Jira, Confluence, Artifactory, CMake, Conan, Bazel, Bash, Zsh
+      - label: AI
+        details: GitHub Copilot, MCP servers, agentic workflows
+      - label: Platforms and infrastructure
+        details: Linux, QNX, Docker, Ansible, Flask, IoT, LoRA
+      - label: Embedded systems and interfaces
+        details: I2C, SPI, CAN, DMA, ISR, RTOS, TCP/IP, IMUs, multimeters, oscilloscopes, KiCad, Altium schematics
+      - label: Data and visualisation
+        details: Elasticsearch, Kibana, Grafana, Azure Databricks, NumPy, Matplotlib
+      - label: Broader strengths
+        details: Agile development, test-driven development, project management, KPI management, technical customer support, documentation, requirements management, test derivation, test levels, V-model, MISRA C, ISO 26262
+    Professional Experience:
+      - company: ETAS (a subsidiary of Bosch)
+        position: Architect Team Lead
+        start_date: 2023-10
+        end_date: present
+        location: Stuttgart (Remote)
+        summary: Test Enablement Team Architect for the Deterministic Middleware Solution.
+        highlights:
+          - Enabled verification of 100% of safety-relevant requirements, supporting an ASIL-B release, through automated target testing on QNX 8, QNX 7, and Linux, plus monitoring and tracking dashboards.
+          - Implemented automated tests and dashboards for dynamic and static middleware performance, improving performance KPIs by over 50% in some areas, including startup time.
+          - Reviewed test specifications and requirements to improve test quality, reduce test time, and remove redundant testing while considering the test pyramid.
+          - Improved test automation pipeline performance by over 100% through parallelisation, removing redundant builds, combining systems, and shift-left testing.
+          - Enabled improvements to code quality and coverage metrics through best practices and gatekeepers.
+      - company: ETAS (a subsidiary of Bosch)
+        position: Senior Software Engineer
+        start_date: 2021-10
+        end_date: 2023-10
+        location: York
+        summary: Testing and Integration Developer for Bosch AUTOSAR Classic.
+        highlights:
+          - Automated periodic downstream code integrations, reducing each integration cycle from 9 months to 2 months through auto-patching, auto-testing, and automatic problem-ticket creation.
+          - Migrated product tests from RCPTT scripts to Python and Py4J, reducing technical debt and cutting typical bug-fix time in half.
+          - Implemented a Requirements Journey with management stakeholders to improve requirements capture and management.
+      - company: RCM2 Ltd
+        position: Senior Project Engineer
+        start_date: 2020-10
+        end_date: 2021-10
+        summary: Sole Functional Owner for OptRail, a first-of-a-kind Small Business Research Initiative project funded by Innovate UK and the Department for Transport.
+        highlights:
+          - Managed the project and secured release of a £500,000 grant across four phases through stakeholder meetings and drafting approval packs.
+          - Implemented embedded software and hardware in C and embedded Python to capture sensor data across a fibre-optic network.
+          - Built dashboards and visualisations that demonstrated the value of the sensing system to stakeholders.
+      - company: Hitachi Rail (Omnicom Balfour Beatty)
+        position: Embedded Systems Engineer
+        start_date: 2016-08
+        end_date: 2020-10
+        highlights:
+          - Led embedded software development of a modular level-crossing monitoring system using CANopen architecture.
+          - Improved reliability, error handling, data availability, and modularity; the system was sold for use across more than 50 railway level crossings.
+          - Managed CE and UKCA certification of the product, including EMC and LVD directives.
+          - Co-led commissioning and installation of systems for the China–Hong Kong Express Rail Link project.
+      - company: ARUP
+        position: Year Placement Student
+        start_date: 2014-09
+        end_date: 2015-08
+    Education:
+      - institution: The University of Manchester
+        area: Electrical and Electronic Engineering
+        degree: MEng
+        start_date: 2011-09
+        end_date: 2016-09
+        highlights:
+          - First Class Honours; second-highest grade.
+          - Founding member of the UAV Society.
+    Certifications:
+      - APM Project Fundamentals Qualification (PFQ), 2018
+      - Corndel DevOps Apprenticeship, 2022
+
+design:
+  theme: classic
+
+locale:
+  language: english
