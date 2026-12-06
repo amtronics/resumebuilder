@@ -39,8 +39,15 @@ validation and completion.
 ## GitHub Actions
 
 Pushing a root-level `.yaml` or `.yml` file automatically runs the
-[Render CV PDFs workflow](./.github/workflows/render-cv.yml). The workflow
-renders every root-level YAML file and uploads the PDFs as the
-`resume-pdfs` artifact on that Actions run. Download it from the run's
-**Artifacts** section. You can also start the workflow manually from the
-repository's **Actions** tab.
+[Render CV and publish preview workflow](./.github/workflows/render-cv.yml).
+The workflow renders every root-level YAML file and publishes an HTML preview
+and PDF to GitHub Pages from the `main` branch. Open the **Resume previews**
+link in the workflow run summary to view or download them in your browser. The
+PDF is also uploaded as the `resume-pdfs` artifact on each workflow run, so it
+remains available from the run's **Artifacts** section until the repository's
+artifact retention period expires. You can start the workflow manually from
+the repository's **Actions** tab.
+
+The Pages preview is publicly accessible. Enable GitHub Pages for the
+repository with **Settings → Pages → Build and deployment → Source: GitHub
+Actions** if Pages has not been enabled yet.

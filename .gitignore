@@ -1,4 +1,5 @@
 .venv/
 rendercv_output/
+site/
 __pycache__/
 *.py[cod]
