@@ -1,0 +1,56 @@
+name: Render CV PDFs
+
+on:
+  push:
+    paths:
+      - "*.yaml"
+      - "*.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install Python
+        run: uv python install 3.12
+
+      - name: Install project dependencies
+        run: uv sync --locked
+
+      - name: Render resume PDFs
+        shell: bash
+        run: |
+          mkdir -p pdfs
+          found_yaml=false
+          for input in *.yaml *.yml; do
+            [[ -f "$input" ]] || continue
+            found_yaml=true
+            output="pdfs/${input%.*}.pdf"
+            uv run --locked rendercv render "$input" \
+              --pdf-path "$output" \
+              --dont-generate-markdown \
+              --dont-generate-html \
+              --dont-generate-png
+          done
+          if [[ "$found_yaml" != true ]]; then
+            echo "No root-level YAML resume files found." >&2
+            exit 1
+          fi
+
+      - name: Upload rendered PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: resume-pdfs
+          path: pdfs/*.pdf
+          if-no-files-found: error
