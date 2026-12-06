@@ -8,6 +8,7 @@ on:
       - ".github/workflows/render-cv.yml"
       - "pyproject.toml"
       - "uv.lock"
+      - "README.md"
   workflow_dispatch:
 
 permissions:
