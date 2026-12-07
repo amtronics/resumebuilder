@@ -1,0 +1,6 @@
+{
+  "yaml.schemas": {
+    "https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json": "master_cv.yaml"
+  },
+  "yaml.completion": true
+}

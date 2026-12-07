@@ -1,13 +1,14 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Amin Gholamzadeh
-  headline: Engineering Professional | Embedded Systems and Software
-  location: Stuttgart (Remote)
+  headline: Systems, Product, Software Engineer
   phone: "+447721742173"
   email: amin.gholamzadeh@icloud.com
   social_networks:
     - network: LinkedIn
       username: gholamzadehamin
+    - network: GitHub
+      username: amtronics
   sections:
     Professional Profile:
       - An engineering professional with 10 years of experience contributing to complex, safety-critical, high-reliability projects across the automotive and railway industries. Experienced in embedded systems and software design, test automation, delivery, and support.
