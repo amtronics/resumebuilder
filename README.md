@@ -56,6 +56,17 @@ editing:
 uv run rendercv render master_cv.yaml --watch
 ```
 
+## Tailor a CV for an application
+
+Save the job description as `applications/company-role/job.md`, then run
+`$tailor-cv` in Codex with this project open. The skill uses `master_cv.yaml`
+to create a tailored `cv.yaml` and render it to `cv.pdf` beside `job.md`.
+Applications with an existing YAML draft and a missing PDF are picked up too.
+
+Run `$tailor-cv company-role` to select one application or refresh its PDF
+from the existing YAML. Add `regenerate` to tailor the YAML again and render
+a new PDF. Application files are git-ignored.
+
 ## Repository
 
 [Source code and resume YAML on GitHub](https://github.com/amtronics/resumebuilder)
