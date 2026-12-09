@@ -56,6 +56,25 @@ editing:
 uv run rendercv render master_cv.yaml --watch
 ```
 
+## Git pre-commit hooks
+
+After `uv sync`, install the hooks once per clone:
+
+```sh
+uv run pre-commit install --hook-type pre-commit --hook-type commit-msg
+```
+
+The hooks check YAML syntax, whitespace, merge-conflict markers, and private
+keys. Changes to `master_cv.yaml` are also rendered with RenderCV to catch
+schema and content errors before committing. Commit subjects must follow
+Conventional Commits, for example `feat: add resume export` or
+`fix(render): correct date formatting`.
+To run all file hooks manually:
+
+```sh
+uv run pre-commit run --all-files
+```
+
 ## Tailor a CV for an application
 
 Save the job description as `applications/company-role/job.md`, then run
