@@ -27,12 +27,11 @@ cv:
         end_date: present
         location: Manchester
         summary: >-
-          Build full-stack, database-backed websites from scratch using AI-assisted development.
+          Implementation of AI powered online businesses from scratch wih full AI-powered pipelines.
           Manage sales, operations and customer relationships across the group's ventures.
         highlights:
           - >-
-            Built GutterCrew and LatchMenders websites to connect customers with local tradespeople.
-            Handle local marketing, search engine optimisation (SEO) and AI search optimisation.
+            Built GutterCrew and LatchMenders websites with full AI backend pipeline to connect customers with local tradespeople.
           - >-
             Built StreetHello's website for its web and promotional design services, tracked leaflet distribution
             via Android and iOS apps, and dynamic digital displays.
@@ -49,11 +48,14 @@ cv:
           - >-
             Cut test execution time by more than half by streamlining test specifications and implementations
             and reviewing requirements.
-          - Automated on-target testing on QNX 7, QNX 8 and Linux.
+          - Automated Hardware and software in the loop testing on QNX 7, QNX 8 and Linux.
           - >-
             Streamlined the test pipeline by running jobs in parallel, eliminating redundant builds and
             moving tests earlier in the pipeline.
           - Built monitoring dashboards to help engineering task forces track performance indicators.
+          - >-
+            Implementation of AI workflows and skills for monitoring reporting of pipeline failures
+
       - company: ETAS (Bosch Group)
         position: Senior Software Engineer
         start_date: 2021-10
