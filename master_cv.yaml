@@ -27,16 +27,15 @@ cv:
         end_date: present
         location: Manchester
         summary: >-
-          Implementation of AI powered online businesses from scratch wih full AI-powered pipelines.
-          Manage sales, operations and customer relationships across the group's ventures.
+          Build AI-powered online businesses from scratch and manage sales, operations and
+          customer relationships across the group's ventures.
         highlights:
           - >-
-            Built GutterCrew and LatchMenders websites with full AI backend pipeline to connect customers with local tradespeople.
-          - >-
-            Built StreetHello's website for its web and promotional design services, tracked leaflet distribution
-            via Android and iOS apps, and dynamic digital displays.
-          - Developed software that generates promotional material from current website designs and prices.
-          - Built FestiveManchester, a Christmas e-commerce site.
+            Launched GutterCrew.co.uk (50+ customers), LatchMenders.co.uk (10+ customers)
+            and StreetHello.com (100,000+ tracked leaflet deliveries).
+          - Built e-commerce stores including FestiveManchester.com and GardenCosy.co.uk.
+          - Developed Android and iOS applications for tracking leaflet distribution.
+          - Developed a bilingual AI voice receptionist for garages.
 
       - company: ETAS (Bosch Group)
         position: Technical Architect for Testing Team
@@ -111,7 +110,10 @@ cv:
       - label: Web, data and monitoring
         details: JavaScript, Flask, SQL, Elasticsearch, Kibana, Grafana, Azure Databricks, NumPy, Matplotlib
       - label: AI-assisted development
-        details: GitHub Copilot, MCP servers, agentic workflows, Codex and Claude Skills
+        details: >-
+          GitHub Copilot, Codex, Claude, AI agents and subagents, agent harness, agent orchestration,
+          prompt and context engineering, MCP, LSP, custom skills, hooks, plugins and automated workflows.
+
     Education:
       - institution: The University of Manchester
         area: Electrical and Electronic Engineering
