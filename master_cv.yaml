@@ -12,13 +12,13 @@ cv:
   sections:
     Professional Profile:
       - >-
-        Systems and software engineer with 10+ years of experience across full product lifecycle including
-        concept, requirements, design, testing, compliance, manufacturing, deployment and commissioning.
+        Systems and software engineer with 10+ years’ experience specialising in embedded systems and test
+        automation for the automotive and rail sectors. My work spans the full product lifecycle, from concept
+        and requirements through design, testing, compliance and manufacturing to deployment and commissioning.
       - >-
-        I bring a practical mindset, strong attention to detail, and a focus on outcomes rather than just activity.
-        I am especially interested in roles where technical depth and leadership intersect,
-        whether through engineering ownership, cross-functional collaboration, or improving how teams design,
-        test, and deliver systems. I aim to help teams build better products with less friction and greater confidence.
+        I have led engineering teams, developed embedded products and shortened release cycles while improving
+        quality metrics. At ETAS, I cut software integration cycles from nine months to two. I enjoy roles that
+        combine hands-on engineering, technical leadership and responsibility for product delivery.
 
     Professional Experience:
       - company: Hamino Group LTD
@@ -27,15 +27,14 @@ cv:
         end_date: present
         location: Manchester
         summary: >-
-          Build AI-powered online businesses from scratch and manage sales, operations and
-          customer relationships across the group's ventures.
+          Build and run AI-powered online businesses, managing sales, operations and customer relationships.
         highlights:
           - >-
-            Launched GutterCrew.co.uk (50+ customers), LatchMenders.co.uk (10+ customers)
-            and StreetHello.com (100,000+ tracked leaflet deliveries).
-          - Built e-commerce stores including FestiveManchester.com and GardenCosy.co.uk.
-          - Developed Android and iOS applications for tracking leaflet distribution.
-          - Developed a bilingual AI voice receptionist for garages.
+            Developed Android and iOS apps for tracking leaflet distribution and launched StreetHello.com,
+            which has tracked 100,000+ deliveries.
+          - Built a bilingual AI voice receptionist for garages.
+          - Launched GutterCrew.co.uk (50+ customers) and LatchMenders.co.uk (10+ customers).
+          - Built e-commerce sites including FestiveManchester.com and GardenCosy.co.uk.
 
       - company: ETAS (Bosch Group)
         position: Technical Architect for Testing Team
@@ -45,74 +44,87 @@ cv:
         summary: Led a five-person test team for the ETAS Deterministic Middleware Solution (EDMS).
         highlights:
           - >-
-            Cut test execution time by more than half by streamlining test specifications and implementations
-            and reviewing requirements.
-          - Automated Hardware and software in the loop testing on QNX 7, QNX 8 and Linux.
+            Reviewed requirements and simplified how tests were specified and implemented, cutting test
+            execution time by more than half.
           - >-
-            Streamlined the test pipeline by running jobs in parallel, eliminating redundant builds and
-            moving tests earlier in the pipeline.
-          - Built monitoring dashboards to help engineering task forces track performance indicators.
-          - >-
-            Implementation of AI workflows and skills for monitoring reporting of pipeline failures
+            Cut full staging build times for the test system from eight hours to three through
+            parallelisation and caching.
+          - Automated hardware-in-the-loop (HIL) and software-in-the-loop (SIL) tests on QNX 7, QNX 8 and Linux.
+          - Built dashboards for engineering task forces to track performance indicators.
+          - Implemented AI workflows and skills to monitor and report pipeline failures.
 
       - company: ETAS (Bosch Group)
         position: Senior Software Engineer
         start_date: 2021-10
         end_date: 2023-10
         location: York
-        summary: Developed test and integration tooling for Bosch AUTOSAR Classic.
+        summary: Developed test and integration tools for Bosch AUTOSAR Classic.
         highlights:
-          - Reduced integration cycles from nine months to two by automating patching, testing and issue creation.
-          - Cut typical bug-fix time in half by migrating product tests from RCPTT scripts to Python and Py4J.
-          - Worked with management to improve how product requirements were captured and maintained.
+          - Cut integration cycles from nine months to two by automating patching, testing and issue creation.
+          - Halved the typical time to fix bugs by migrating product tests from RCPTT scripts to Python and Py4J.
+
       - company: RCM2 Ltd
         position: Senior Project Engineer
         start_date: 2020-10
         end_date: 2021-10
         summary: >-
-          Sole functional owner for OptRail, a Small Business Research Initiative project funded by Innovate UK
+          Sole functional owner of OptRail, a Small Business Research Initiative project funded by Innovate UK
           and the Department for Transport.
         highlights:
           - >-
-            Secured the release of £500,000 in grant funding across four project phases by leading stakeholder reviews
-            and preparing approval packs.
+            Secured the release of £500,000 in grant funding across four project phases by leading
+            stakeholder reviews and preparing approval packs.
           - >-
-            Built sensor hardware and wrote embedded software in C and Python to collect data over a fibre-optic
-            network.
-          - Built dashboards to demonstrate the sensing system's capabilities to stakeholders.
+            Built sensor hardware and wrote embedded C and Python code to collect data over a fibre-optic network.
+          - Created dashboards to show stakeholders what the sensing system could measure.
+
       - company: Hitachi Rail (Omnicom Balfour Beatty)
         position: Embedded Systems Engineer
         start_date: 2016-08
         end_date: 2020-10
+        summary: >-
+          Led the development and maintenance of remote condition monitoring systems for railways in
+          the UK, Japan, China and Singapore.
         highlights:
           - >-
-            Led embedded software development for a modular CANopen monitoring system sold for use at more than
-            50 railway level crossings.
-          - Improved system reliability, error handling, data availability and modularity.
-          - Managed CE conformity for the product, including electromagnetic compatibility and low-voltage requirements.
-          - Co-led commissioning and installation of systems for the China–Hong Kong Express Rail Link project.
+            Developed C++ software for RelayALERT, an RTOS-based system for monitoring railway points,
+            and co-led installation and commissioning for the China–Hong Kong Express Rail Link.
+          - >-
+            Developed the concept and designed the software architecture for LXALERT, a modular
+            CANopen system for monitoring level crossings across 50 Network Rail sites.
+          - Wrote all LXALERT software and firmware in C and Python.
+          - >-
+            Provided field engineering support and took part in factory acceptance testing (FAT),
+            installation and commissioning.
+          - >-
+            Managed CE conformity for LXALERT, including certification work covering electromagnetic
+            compatibility (EMC) and the Low Voltage Directive (LVD).
+          - Developed software for LoRaWAN-based IoT devices to monitor railway signalling posts remotely.
+
       - company: ARUP
         position: Year Placement Student
         start_date: 2014-09
         end_date: 2015-08
+
     Core Skills:
       - label: Embedded systems and software
         details: >-
           C, C++, Python, QNX, Linux, AUTOSAR Classic, RTOS, CAN/CANopen, I2C, SPI, DMA, interrupts, TCP/IP,
-          sensor integration
-      - label: Electronics
-        details: KiCad, Altium schematics, oscilloscopes, multimeters, inertial measurement units
+          LoRaWAN, IoT, sensor integration
       - label: Verification and functional safety
         details: >-
-          Test automation, on-target testing, Robot Framework, requirements management, V-model, MISRA C, ISO 26262
+          Test automation, HIL and SIL testing, on-target testing, Robot Framework, requirements management,
+          V-model, MISRA C, ISO 26262
       - label: Build and delivery
         details: CI/CD, Jenkins, GitHub Actions, Git, Docker, Ansible, CMake, Conan, Bazel, Artifactory, Bash
+      - label: Electronics
+        details: KiCad, Altium schematics, oscilloscopes, multimeters, inertial measurement units
       - label: Web, data and monitoring
         details: JavaScript, Flask, SQL, Elasticsearch, Kibana, Grafana, Azure Databricks, NumPy, Matplotlib
       - label: AI-assisted development
         details: >-
-          GitHub Copilot, Codex, Claude, AI agents and subagents, agent harness, agent orchestration,
-          prompt and context engineering, MCP, LSP, custom skills, hooks, plugins and automated workflows.
+          GitHub Copilot, Codex, Claude, agent and subagent orchestration, harnesses, prompt and context
+          engineering, MCP, LSP, custom skills, hooks, plugins, workflow automation
 
     Education:
       - institution: The University of Manchester
@@ -120,9 +132,10 @@ cv:
         degree: MEng (First Class Honours)
         start_date: 2011-09
         end_date: 2016-09
+
     Certifications:
-      - APM Project Fundamentals Qualification (PFQ), 2018
       - Corndel DevOps Apprenticeship, 2022
+      - APM Project Fundamentals Qualification (PFQ), 2018
 
 design:
   theme: engineeringresumes
